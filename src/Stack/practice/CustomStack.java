@@ -2,7 +2,7 @@ package Stack.practice;
 //Stack can be implemented using an array
 public class CustomStack {
     //fields
-    private int[] data;
+    protected int[] data;
     private static final int default_size = 10;
 
     //constructors
@@ -18,7 +18,7 @@ public class CustomStack {
     }
 
     //global pointer that will point to last position of stack
-    private int ptr = -1; //-1 when stack is empty/holding no position
+    protected int ptr = -1; //-1 when stack is empty/holding no position
 
     //methods
     public void push(int val) throws Exception{
